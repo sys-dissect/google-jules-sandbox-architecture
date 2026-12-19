@@ -6,6 +6,8 @@
 |---|---|---|---|---|---|---|
 | AWS Firecracker microVM (KVM) | hardware VM, pci=off, virtio-MMIO | 4 vCPU, 8 GiB | Linux 6.8.0 custom devbox (Ubuntu 24.04) | open outbound NAT (HTTPS/UDP) | durable within task, ephemeral across tasks | 2026-10 to 2026-11-07 |
 
+> **Archived record.** Google Jules shuts down 2026-12-31. Measurements here are dated Oct-Nov 2026, from live sessions before the read-only period. The architecture described no longer accepts new tasks; this repo is kept as the record of what was measured.
+
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
