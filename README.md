@@ -1,5 +1,13 @@
 # Google Jules Systems Architecture: Empirical Sandbox Dissection
 
+> Part of the sys-dissect empirical sandbox series by Onkar Badve. Comparison matrix and sibling teardowns: [github.com/sys-dissect](https://github.com/sys-dissect). Siblings: [Meta Muse](https://github.com/sys-dissect/meta-muse-sandbox-architecture), [Gemini Spark](https://github.com/sys-dissect/gemini-spark-sandbox-architecture), [Gemini Notebook (NotebookLM)](https://github.com/sys-dissect/gemini-notebook-sandbox-architecture).
+
+| Runtime | Isolation | CPU / RAM | Kernel | Egress | Persistence | Measured |
+|---|---|---|---|---|---|---|
+| AWS Firecracker microVM (KVM) | hardware VM, pci=off, virtio-MMIO | 4 vCPU, 8 GiB | Linux 6.8.0 custom devbox (Ubuntu 24.04) | open outbound NAT (HTTPS/UDP) | durable within task, ephemeral across tasks | 2026-10 to 2026-11-07 |
+
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Ubuntu%2024.04%20%7C%20Linux%206.8--devbox-informational.svg)](evidence/HARDENING.md)
 [![Hypervisor `[Tier 1]`](https://img.shields.io/badge/Hypervisor-AWS%20Firecracker%20(ACPI%20FIRECK)-blue.svg)](evidence/FIRECRACKER_AND_VSOCK.md)
@@ -352,3 +360,14 @@ All conclusions in this report are substantiated by raw outputs and expanded aud
 ## License
 
 This empirical systems study and all associated evidence files are released under the [MIT License](LICENSE).
+
+## Cite this
+
+```bibtex
+@misc{badve2026google,
+  author = {Badve, Onkar (sys-dissect)},
+  title  = {Google Jules sandbox architecture},
+  year   = {2026},
+  url    = {https://github.com/sys-dissect/google-jules-sandbox-architecture}
+}
+```
